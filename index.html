@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Floricultura Styllos Flores | Catanduva</title>
+<meta name="description" content="Cestas, buquês e bandejas da Floricultura Styllos Flores, em Catanduva. Monte o pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--red:#b01c24;--red2:#8f1219;--sun:#fbe9a6;--sun2:#f4d36b;--wall:#fffdf8;--ink:#2a1a18;--leaf:#e9efe0;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--wall)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08}
+.wrap{padding:clamp(56px,8vw,104px) var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+h2{font-size:clamp(32px,5vw,56px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;border-radius:4px;font-size:16px}
+.btn.sun{background:var(--sun);color:var(--red2)}
+.btn.line{border:2px solid var(--sun);color:var(--sun)}
+.btn.red{background:var(--red);color:#fff}
+.dz{width:34px;height:34px;flex:none}
+/* letreiro */
+.sign{background:var(--sun);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--pad);border-bottom:4px solid var(--red)}
+.sign .logo{font-family:"Yellowtail",cursive;font-size:42px;line-height:1;color:var(--red);text-decoration:none}
+.sign .logo small{font:700 11px "DM Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--red2);margin-left:10px}
+.sign a.t{white-space:nowrap;font-weight:700;color:var(--red2);font-size:15px}
+/* topo */
+.hero{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph{aspect-ratio:4/5;overflow:hidden;background:var(--red2)}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--pad) 56px}
+.hero h1{font-size:clamp(38px,9vw,68px);margin-bottom:20px}
+.hero p{max-width:34em;color:#fff;font-size:18px;margin-bottom:28px}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px}.hero .tx{padding:72px 48px 72px var(--pad);align-self:center;max-width:680px;justify-self:end}.hero .ph{order:2;aspect-ratio:auto;height:100%}}
+/* faixa nota */
+.band{background:var(--sun);color:var(--red2);border-block:4px solid var(--red);padding:18px var(--pad);display:flex;gap:18px 40px;flex-wrap:wrap;justify-content:center;align-items:center;font-weight:700}
+.band b{font:400 34px "Young Serif";margin-right:8px}
+.band span{display:flex;align-items:center;gap:10px}
+/* vitrine */
+.vit{background:var(--wall)}
+.vit .lead{max-width:36em;margin-bottom:40px;font-size:18px}
+.vit .eyebrow{color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px}}
+.card .pic{aspect-ratio:4/5;overflow:hidden;background:var(--leaf);border-bottom:6px solid var(--red)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:22px;margin:16px 0 8px}
+.card p{font-size:15.5px;margin-bottom:14px}
+.card .peca{font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px solid var(--sun2);padding:10px 0;display:inline-block}
+/* frase */
+.frase{background:var(--red2);color:#fff;text-align:center}
+.frase p{font:400 clamp(28px,5.2vw,58px)/1.15 "Young Serif",serif;max-width:19em;margin:20px auto 0}
+.frase .dz{width:54px;height:54px;display:block;margin:0 auto}
+/* loja */
+.loja{background:var(--ink);color:#fff}
+.loja .in{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.loja .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}}
+.loja .eyebrow{color:var(--sun)}
+.loja p{color:#f2e6e1;margin-bottom:14px}
+.loja .pics{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}
+.loja .pics .pic{aspect-ratio:3/4;overflow:hidden}
+.loja .pics img{width:100%;height:100%;object-fit:cover}
+.loja .pics div:last-child{margin-top:36px}
+/* galeria */
+.gal{background:var(--sun)}
+.gal .eyebrow{color:var(--red2)}
+.gal h2{color:var(--ink)}
+.gg{display:grid;gap:18px 14px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:32px}
+@media(min-width:900px){.gg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gg .pic{aspect-ratio:1/1;overflow:hidden}
+.gg img{width:100%;height:100%;object-fit:cover}
+.gg figcaption{font-size:14.5px;margin-top:8px;color:var(--ink)}
+/* depoimentos */
+.dep{background:var(--red);color:#fff}
+.dep .eyebrow{color:var(--sun)}
+.cards{display:grid;gap:18px;margin-top:30px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dep blockquote{background:var(--wall);color:var(--ink);padding:28px 24px;border-radius:4px;display:flex;flex-direction:column;gap:16px;justify-content:space-between}
+.dep blockquote p{font-size:17.5px}
+.dep cite{font-style:normal;font-weight:700;color:var(--red2);font-size:15px}
+.stars{color:var(--red);letter-spacing:.2em;font-size:18px}
+/* pedido */
+.ped{background:var(--leaf)}
+.ped .eyebrow{color:var(--red)}
+form[data-pedido]{background:var(--wall);border:3px solid var(--red);padding:clamp(20px,4vw,40px);max-width:760px;display:grid;gap:18px;margin-top:28px}
+fieldset{border:0;padding:0;display:grid;gap:10px}
+legend{font:400 24px "Young Serif";margin-bottom:12px}
+form[data-pedido] label:has(input[type=checkbox]){border:2px solid #d9cfc4;padding:12px 16px;display:flex;align-items:center;background:#fff}
+form[data-pedido] label:has(input[type=checkbox]:checked){background:var(--red);border-color:var(--red);color:#fff}
+form[data-pedido] label:has(:focus-visible){outline:3px solid var(--sun2);outline-offset:2px}
+form[data-pedido] input[type=text]{border:2px solid #d9cfc4;padding:0 14px;font-family:inherit;background:#fff}
+[data-msg]{background:var(--sun);padding:14px 16px;font-size:15.5px;color:var(--ink)}
+[data-envia]{background:var(--red);color:#fff}
+/* duvidas */
+.duv{background:var(--wall)}
+.duv .eyebrow{color:var(--red)}
+.duv .lista{max-width:820px;margin-top:24px}
+details{border-top:2px solid var(--sun2)}details:last-child{border-bottom:2px solid var(--sun2)}
+summary{font:400 20px "Young Serif";padding:14px 0}
+details p{padding:0 0 18px;max-width:40em}
+/* horario */
+.hor{background:var(--ink);color:#fff}
+.hor .in{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hor .in{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px}}
+.hor .eyebrow{color:var(--sun)}
+.hor ul{list-style:none;padding:0}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #5a4743}
+.hor address{font-style:normal;margin-bottom:22px;font-size:18px}
+footer{background:var(--red2);color:#fff;text-align:center;padding:40px var(--pad) 110px;font-size:15px}
+footer .logo{font:42px "Yellowtail";color:var(--sun);display:block;margin-bottom:6px}
+.fix{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;background:var(--red);color:#fff;border:2px solid var(--sun)}
+.fix{visibility:hidden}.fix.on{transform:none;visibility:visible}
+@media(max-width:600px){.sign .logo small{display:none}}
+@media(min-width:900px){.fix{left:auto;right:24px;width:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mg" viewBox="0 0 100 100"><g fill="#fff" stroke="#c9bfae" stroke-width="1.5"><ellipse cx="50" cy="22" rx="9" ry="21"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(30 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(90 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(150 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(210 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(270 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(300 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="21" transform="rotate(330 50 50)"/></g><circle cx="50" cy="50" r="12" fill="#f4b400"/></symbol></svg>
+<header class="sign"><a class="logo" href="#">Styllos<small>Flores e decorações</small></a><a class="t" data-botao-topo href="#pedido">Montar pedido</a></header>
+<section class="hero">
+ <div class="ph"><img src="img/cesta.jpg" alt="Cesta de rosas vermelhas com urso de pelúcia, bombons e balão de coração" width="1200" height="1600"></div>
+ <div class="tx">
+  <p class="eyebrow" data-abre="0" style="color:var(--sun)">Floricultura em Catanduva</p>
+  <h1 data-abre="1">Rosas, margaridas e cestas para quem você gosta.</h1>
+  <p data-abre="2">Cestas com urso e balão, buquês em papel kraft e bandejas de café da manhã. Escolha, monte o pedido e envie no WhatsApp.</p>
+  <div class="bt" data-abre="3" data-cta-topo><a data-btn class="btn sun" href="#pedido">Montar meu pedido</a><a data-btn class="btn line" href="#vitrine">Ver as flores</a></div>
+ </div>
+</section>
+<div class="band"><span><svg class="dz"><use href="#mg"/></svg><b>4,8</b> nota no Google</span><span>50 avaliações</span><span>Rua Antônio Girol, 664 · Catanduva</span></div>
+<section class="wrap vit" id="vitrine"><div class="in">
+ <p class="eyebrow">Para presentear</p><h2>O que sai da vitrine</h2>
+ <p class="lead">Cada peça tem seu botão: um toque e a mensagem já vai pronta para o WhatsApp da loja. Valores e prazo vocês combinam na conversa.</p>
+ <div class="grid">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cesta.jpg" alt="Cesta de rosas, urso e balão" loading="lazy"></div><h3>Cesta de rosas, urso e balão</h3><p>Rosas vermelhas e brancas numa cesta de vime, com ursinho de pelúcia, bombons e balão de coração.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Cesta%20de%20rosas%20com%20urso%20e%20bal%C3%A3o.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Bandeja de café da manhã" loading="lazy"></div><h3>Bandeja de café da manhã</h3><p>Pães, frutas, frios e suco numa bandeja de madeira com laço de fita.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Bandeja%20de%20caf%C3%A9%20da%20manh%C3%A3.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/kraft.jpg" alt="Buquê em papel kraft" loading="lazy"></div><h3>Buquê em papel kraft</h3><p>Rosas vermelhas e margaridas brancas, com a frase "Você é + que especial!" impressa no papel.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Buqu%C3%AA%20em%20papel%20kraft.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/margaridas.jpg" alt="Buquê de margaridas e rosas" loading="lazy"></div><h3>Buquê de margaridas e rosas</h3><p>Margaridas brancas, rosas vermelhas e alstroemérias cor-de-rosa, com bombons entre as flores.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Buqu%C3%AA%20de%20margaridas%2C%20rosas%20e%20alstroem%C3%A9rias.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/balao.jpg" alt="Balão de coração com rosas" loading="lazy"></div><h3>Balão de coração com rosas</h3><p>Balão vermelho de coração com "Feliz dia, te amo", preso a rosas na cesta.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Bal%C3%A3o%20de%20cora%C3%A7%C3%A3o%20com%20rosas.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/presentes.jpg" alt="Potes e presentes embalados" loading="lazy"></div><h3>Potes e presentes embalados</h3><p>Potes, canecas e cestinhas de presente embalados com laço, na estante da loja.</p><a data-btn class="peca" href="https://wa.me/5517991111975?text=Oi%2C%20Styllos%20Flores%21%20Vim%20pelo%20site%20e%20quero%3A%20Potes%20e%20presentes%20embalados.%20Qual%20o%20valor%20e%20para%20quando%20fica%20pronto%3F" target="_blank" rel="noopener">Pedir este</a></article>
+
+ </div></div></section>
+<section class="wrap frase"><svg class="dz" aria-hidden="true"><use href="#mg"/></svg><p data-palavras>Rosas vermelhas, margaridas brancas e alstroemérias em cestas, buquês e bandejas.</p></section>
+<section class="wrap loja"><div class="in">
+ <div><p class="eyebrow">A loja</p><h2>Fachada branca, letreiro vermelho em faixa amarela.</h2>
+  <p>Na Rua Antônio Girol, em Catanduva, a entrada tem vasos de flores brancas na calçada e plantas dos dois lados do portão.</p>
+  <p>Lá dentro, uma estante de ferro guarda potes, canecas e cestinhas de presente embalados com laço, e ursinhos de pelúcia no alto.</p>
+  <p><a data-btn class="btn sun" href="#horario">Ver horário e endereço</a></p></div>
+ <div class="pics" data-entra="sobe"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Floricultura Styllos, com letreiro amarelo e vasos de flores brancas" loading="lazy"></div><div class="pic"><img src="img/estante.jpg" alt="Estante com potes, canecas e presentes embalados e ursinhos no alto" loading="lazy"></div></div>
+</div></section>
+<section class="wrap gal"><div class="in"><p class="eyebrow">De perto</p><h2>Os detalhes</h2><div class="gg">
+<figure data-entra="foto"><div class="pic"><img src="img/urso.jpg" alt="Urso de pelúcia entre as rosas" loading="lazy"></div><figcaption>Urso de pelúcia entre as rosas</figcaption></figure><figure data-entra="foto"><div class="pic"><img src="img/frutas.jpg" alt="Morangos e uvas na bandeja" loading="lazy"></div><figcaption>Morangos e uvas na bandeja</figcaption></figure><figure data-entra="foto"><div class="pic"><img src="img/frase.jpg" alt="A frase impressa no papel kraft" loading="lazy"></div><figcaption>A frase impressa no papel kraft</figcaption></figure><figure data-entra="foto"><div class="pic"><img src="img/bombons.jpg" alt="Bombons entre margaridas e rosas" loading="lazy"></div><figcaption>Bombons entre margaridas e rosas</figcaption></figure><figure data-entra="foto"><div class="pic"><img src="img/ursinhos.jpg" alt="Ursinhos no alto da estante" loading="lazy"></div><figcaption>Ursinhos no alto da estante</figcaption></figure><figure data-entra="foto"><div class="pic"><img src="img/entrada.jpg" alt="Entrada da loja com vasos de flores brancas" loading="lazy"></div><figcaption>Entrada da loja com vasos de flores brancas</figcaption></figure>
+</div></div></section>
+<section class="wrap dep"><div class="in"><p class="eyebrow">No Google</p><h2>Quem deu 5 estrelas</h2><div class="cards">
+ <blockquote data-entra="sobe"><span class="stars" aria-label="5 estrelas">★★★★★</span><p>Muito bom atendimento muitas variedades e tudo com muita qualidade Styllo se flores não te largo nunca mais !</p><cite>Leandro O., no Google</cite></blockquote>
+ <blockquote><span class="stars" aria-label="5 estrelas">★★★★★</span><p>As flores são muito bonitas, veio bem embalado e chegou bem rápido. Minha namorada adorou, recomendo!</p><cite>MielsenBr 190, no Google</cite></blockquote>
+ <blockquote><span class="stars" aria-label="5 estrelas">★★★★★</span><p>Simplesmente maravilhoso, atendimento impecável e o buquê da noiva uma perfeição. Nota 1000 para vcs</p><cite>Sônia O., no Google</cite></blockquote>
+</div></div></section>
+<section class="wrap ped" id="pedido"><div class="in"><p class="eyebrow">Monte o pedido</p><h2>Marque o que quer e envie</h2><p>A mensagem se escreve sozinha. Você confere e manda.</p>
+<form data-pedido="5517991111975" data-oi="Oi, Styllos Flores! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e para quando fica pronto?">
+ <fieldset><legend>O que vai hoje?</legend>
+  <label><input type="checkbox" value="uma cesta de rosas com urso e balão" checked>Cesta de rosas com urso e balão</label>
+  <label><input type="checkbox" value="uma bandeja de café da manhã">Bandeja de café da manhã</label>
+  <label><input type="checkbox" value="um buquê em papel kraft">Buquê em papel kraft</label>
+  <label><input type="checkbox" value="um buquê de margaridas e rosas">Buquê de margaridas e rosas</label>
+  <label><input type="checkbox" value="um balão de coração com rosas">Balão de coração com rosas</label>
+  <label><input type="checkbox" value="um presente da estante">Presente da estante</label>
+ </fieldset>
+ <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quem, recado no cartão">
+ <p data-msg aria-live="polite">Oi, Styllos Flores! Vim pelo site e quero fazer um pedido.</p>
+ <a data-btn data-envia class="btn red" href="https://wa.me/5517991111975" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+</form></div></section>
+<section class="wrap duv"><div class="in"><p class="eyebrow">Dúvidas</p><h2>Antes de pedir</h2><div class="lista">
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" e toque em enviar. A conversa abre no WhatsApp da loja com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores não estão no site. Pergunte no WhatsApp e a loja responde para cada peça.</p></details>
+ <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp. Uma cliente conta no Google que as flores vieram bem embaladas e chegaram rápido.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 8h às 17h30. Sábado, das 8h ao meio-dia. Domingo fechado.</p></details>
+ <details><summary>Posso ir até a loja?</summary><p>Pode. Fica na Rua Antônio Girol, 664, no bairro Bela Vista, em Catanduva.</p></details>
+ <details><summary>Dá para escolher o recado?</summary><p>Escreva o que quiser no campo de detalhes do pedido e combine o resto no WhatsApp.</p></details>
+</div></div></section>
+<section class="wrap hor" id="horario"><div class="in">
+ <div><p class="eyebrow">Horário</p><h2>Quando passar por aqui</h2><ul>
+ <li><span>Segunda a sexta</span><b>08:00 – 17:30</b></li><li><span>Sábado</span><b>08:00 – 12:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div>
+ <div><p class="eyebrow">Endereço</p><h2>Catanduva</h2><address>Rua Antônio Girol, 664<br>Bela Vista, Catanduva - SP<br>CEP 15807-311</address>
+ <p style="margin-bottom:18px">Telefone e WhatsApp: (17) 99111-1975</p><a data-btn class="btn sun" href="https://wa.me/5517991111975" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></section>
+<footer><span class="logo">Styllos</span>Floricultura Styllos Flores · Catanduva - SP</footer>
+<a data-btn class="btn fix" id="fix" href="#pedido">Montar meu pedido</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",function(){document.getElementById("fix").classList.toggle("on",scrollY>700)},{passive:true})</script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
